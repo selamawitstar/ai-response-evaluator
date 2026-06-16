@@ -1,2 +1,25 @@
-# ai-response-evaluator
-AI-powered platform for evaluating and scoring AI-generated responses based on accuracy, helpfulness, safety, clarity, and overall quality. Built to demonstrate AI evaluation, prompt engineering, data annotation, and software testing skills.
+# AI Response Evaluator
+
+A web-based platform designed to evaluate AI-generated responses using structured scoring criteria including accuracy, clarity, helpfulness, safety, and completeness.
+
+## Features
+- AI response comparison
+- Quality scoring system
+- Prompt evaluation
+- Annotation workflow
+- Analytics dashboard
+
+## Technologies
+- Python
+- JavaScript
+- HTML/CSS
+- OpenAI API
+- GitHub
+
+## Skills Demonstrated
+- AI Evaluation
+- Prompt Engineering
+- Data Annotation
+- Quality Assurance
+- Software Testing
+- Web Development
